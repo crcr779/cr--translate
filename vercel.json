@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/translate.py": {
+      "runtime": "vercel-python@0.6.0"
+    }
+  },
+  "routes": [
+    { "src": "/api/translate", "dest": "/api/translate.py" }
+  ]
+}
